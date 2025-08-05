@@ -1,0 +1,17 @@
+import pandas as pd
+# Create data as a dictionary
+data = {
+    'Name': ['Bilal', 'Owais', 'Ahmed'],
+    'Age': [25, 22, 30],
+    'City': ['Lahore', 'Karachi', 'Islamabad']
+}
+# Convert dictionary to DataFrame
+df = pd.DataFrame(data)
+# Print the DataFrame
+print(df)
+
+Result:
+Name  Age       City
+0  Bilal   25     Lahore
+1  Owais   22    Karachi
+2  Ahmed   30  Islamabad
